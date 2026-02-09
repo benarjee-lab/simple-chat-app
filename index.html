@@ -1,4 +1,13 @@
 <style>
+  @keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#messages li { 
+  animation: fadeIn 0.3s ease forwards;
+  /* ... keep your other existing styles ... */
+}
   body { margin: 0; font-family: sans-serif; background-color: #f0f2f5; display: flex; flex-direction: column; height: 100vh; }
   header { background: #0084ff; color: white; padding: 15px; text-align: center; font-weight: bold; }
   
@@ -59,4 +68,5 @@
     messages.appendChild(item);
     messages.scrollTop = messages.scrollHeight;
   });
+
 </script>
