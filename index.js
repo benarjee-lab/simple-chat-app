@@ -24,6 +24,9 @@ io.on('connection', (socket) => {
   });
 });
 
+// This tells the app to use Render's port OR 3000 locally
+const PORT = process.env.PORT || 3000;
+
 http.listen(PORT, () => {
-  console.log(`Chat server running at http://localhost:${PORT}`);
+  console.log('Server is running...');
 });
